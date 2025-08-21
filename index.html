@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio - Binthia V H</title>
+  <link rel="icon" href="/images/Binthia_1.jpg" type-="x-icon">
+  <link rel="stylesheet" href="/styles.css" type="text/css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      margin: 0;
+      background-color: #0D1B2A;
+      color: white;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .meter {
+      width: 300px;
+      border-radius: 12px;
+    }
+    .meter::-webkit-meter-bar {
+      background: white;
+      border-radius: 12px;
+    }
+    section, header {
+      min-height: calc(100vh - 35vh);
+    }
+  </style>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="bg-[#050918] sticky top-0 z-50 text-white text-lg">
+    <div class="mx-auto flex items-center justify-between py-4 px-6 md:px-12">
+      <h4 class="text-xl font-semibold lg:pl-20">Portfolio</h4>
+      <button id="menu-btn" class="block md:hidden p-2">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+      <ul id="menu" class="hidden md:flex space-x-10 lg:pr-20">
+        <li><a href="#Home" class="hover:text-[#06b6d4] inline-block animate-slide-up delay-100">Home</a></li>
+        <li><a href="#About" class="hover:text-[#06b6d4] inline-block animate-slide-up delay-200">About</a></li>
+        <li><a href="#Education" class="hover:text-[#06b6d4] inline-block animate-slide-up delay-300">Education</a></li>
+        <li><a href="#Skills" class="hover:text-[#06b6d4] inline-block animate-slide-up delay-400">Skills</a></li>
+        <li><a href="#Project" class="hover:text-[#06b6d4] inline-block animate-slide-up delay-500">Project</a></li>
+        <li><a href="#Contact" class="hover:text-[#06b6d4] inline-block animate-slide-up delay-600">Contact</a></li>
+    </ul>
+
+    </div>
+    <ul id="mobile-menu" class="md:hidden bg-[#050918] px-6 pb-4 hidden flex-col space-y-4">
+      <li><a href="#Home" class="block hover:text-[#06b6d4]">Home</a></li>
+      <li><a href="#About" class="block hover:text-[#06b6d4]">About</a></li>
+      <li><a href="#Skills" class="block hover:text-[#06b6d4]">Skills</a></li>
+      <li><a href="#Project" class="block hover:text-[#06b6d4]">Project</a></li>
+      <li><a href="#Contact" class="block hover:text-[#06b6d4]">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HOME -->
+  <header id="Home" class="flex flex-col-reverse md:flex-row items-center justify-center gap-12 md:gap-40 my-40 px-6 md:px-0">
+    <div class="max-w-md text-center md:text-left">
+      <span class="inline-block text-xl animate-slide-down">Hello, It's Me</span><br/>
+      <span class="inline-block text-4xl font-bold animate-slide-left">Binthia V H</span><br/><br/>
+      <span class="inline-block text-xl animate-slide-right">And I'm a <span id="dynamic" class="text-3xl font-bold text-[#22d3ee]"></span></span><br/>
+      <p class="text-xl mt-4 animate-slide-up">I'm a web designer fresher with expertise in frontend development and more...</p><br/>
+      <div class="flex justify-center md:justify-start gap-4 animate-slide-up">
+        <a href="https://github.com/Binthia"><i class="fa-brands fa-github text-2xl hover:text-[#22d3ee]"></i></a>
+        <a href="https://www.linkedin.com/in/binthia-v-h/"><i class="fa-brands fa-linkedin text-2xl hover:text-[#22d3ee]"></i></a>
+      </div><br/>
+      <a href="#About">
+        <button class="bg-[#06b6d4] rounded-full px-4 py-3 hover:shadow-[0_0_10px_#22d3ee] animate-slide-right">More About Me</button>
+      </a>
+    </div>
+    <div class="p-1 bg-white rounded-full shadow-[0_0_100px_#22d3ee] max-w-[400px] w-full">
+      <div class="p-2 rounded-full shadow-[0_0_2px_white]" style="background: conic-gradient(#22d3ee, #a855f7, #22d3ee);">
+        <img class="rounded-full w-full h-auto object-cover" src="/images/Binthia_1.jpg" alt="Profile picture"/>
+      </div>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="About" class="my-40 flex flex-col md:flex-row items-center justify-center gap-20 px-5 md:px-20">
+    <div>
+      <div class="p-1 bg-white rounded-full shadow-[0_5px_100px_#22d3ee,5px_0_100px_#a855f7] max-w-[300px] w-full">
+        <div class="p-2 rounded-full shadow-[0_0_2px_white]" style="background: conic-gradient(#22d3ee, #a855f7, #22d3ee);">
+          <img class="rounded-full w-full h-auto object-cover" src="/images/B.jpg" alt="About profile"/>
+        </div>
+      </div>
+    </div>
+    <div class="max-w-3xl text-center md:text-left">
+      <h1 class="text-3xl font-bold mb-3">About Me</h1>
+      <h4 class="text-2xl mb-4">Frontend Developer</h4>
+      <p class="text-base text-justify mb-6">
+        Hi, I’m Binthia V H, a tech enthusiast and recent graduate in Electronics and Communication Engineering with a strong passion for software development. My journey in coding has equipped me with skills in Java, Python, JavaScript, React.js, and MySQL, along with hands-on experience in building projects like a Student Management System and a Social Community Platform.
+        I thrive on problem-solving and love transforming ideas into functional, user-centric applications. My internships at IVA Techno’s and Workcohol honed my ability to collaborate in teams, optimize performance, and deliver responsive designs. Beyond code, I’m a lifelong learner—currently exploring modern frameworks and sharpening my full-stack development skills.
+        When I’m not debugging, you’ll find me contributing to open-source projects, attending tech workshops, or mentoring peers. I’m eager to kickstart my career in a dynamic environment where I can grow, innovate, and create impactful solutions.
+        <br>Let’s build something amazing together!
+      </p>
+      <a href="#Home">
+        <button class="bg-[#06b6d4] rounded-full px-6 py-3 hover:shadow-[0_0_10px_#22d3ee]">Back to Home</button>
+      </a>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="Education">
+    <h1 class="text-2xl md:text-3xl font-bold text-center mb-10 md:mb-16">My Education</h1>
+    <div class="flex flex-col lg:flex-row justify-center gap-8 px-4 sm:px-8 md:px-12 lg:px-20 xl:px-32">
+      <div class="w-full lg:w-1/2">
+        <h1 class="text-xl md:text-2xl font-bold text-center mb-8 md:mb-12">Education</h1>
+        <div class="space-y-6">
+          <div class="hover:shadow-[0_0_10px_white] relative border-l-2 border-cyan-400 rounded-lg p-4 transition-shadow duration-300">
+            <div class="absolute -left-[9px] top-6 w-3 h-3 bg-cyan-400 rounded-full"></div>
+            <p class="text-sm md:text-base">2021 - 2025</p>
+            <p class="text-lg md:text-xl font-medium mt-1">Karunya Institute of Technology and Sciences</p>
+            <p class="text-sm md:text-base mt-2">CGPA: 8.64</p>
+          </div>
+          <div class="hover:shadow-[0_0_10px_white] relative border-l-2 border-cyan-400 rounded-lg p-4 transition-shadow duration-300">
+            <div class="absolute -left-[9px] top-6 w-3 h-3 bg-cyan-400 rounded-full"></div>
+            <p class="text-sm md:text-base">2021 - 2025</p>
+            <p class="text-lg md:text-xl font-medium mt-1">Amala Matriculation School</p>
+            <p class="text-sm md:text-base mt-2">Percentage: 92%</p>
+          </div>
+          <div class="hover:shadow-[0_0_10px_white] relative border-l-2 border-cyan-400 rounded-lg p-4 transition-shadow duration-300">
+            <div class="absolute -left-[9px] top-6 w-3 h-3 bg-cyan-400 rounded-full"></div>
+            <p class="text-sm md:text-base">2021 - 2025</p>
+            <p class="text-lg md:text-xl font-medium mt-1">Amala Matriculation School</p>
+            <p class="text-sm md:text-base mt-2">Percentage: 91%</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="w-full lg:w-1/2 mt-12 lg:mt-0">
+        <h1 class="text-xl md:text-2xl font-bold text-center mb-8 md:mb-12">Internships</h1>
+        <div class="space-y-6">
+          <div class="hover:shadow-[0_0_10px_white] relative p-4 border-l-2 border-cyan-400 rounded-lg transition-shadow duration-300">
+            <div class="absolute -left-[9px] top-6 w-3 h-3 bg-cyan-400 rounded-full"></div>
+            <p class="text-sm md:text-base">June 2024 – July 2024</p>
+            <p class="text-lg md:text-xl font-medium mt-1">Workcohol</p>
+            <p class="text-sm md:text-base mt-2">Built Pavee’s Milk (responsive website) using HTML, CSS, JavaScript. Improved UX through design collaboration & cross-browser optimization.</p>
+          </div>
+          <div class="hover:shadow-[0_0_10px_white] relative p-4 border-l-2 border-cyan-400 rounded-lg transition-shadow duration-300">
+            <div class="absolute -left-[9px] top-6 w-3 h-3 bg-cyan-400 rounded-full"></div>
+            <p class="text-sm md:text-base">Jan 2025 – Mar 2025</p>
+            <p class="text-lg md:text-xl font-medium mt-1">IVA Technos</p>
+            <p class="text-sm md:text-base mt-2">Developed Social Community Platform with React & Tailwind CSS (30% faster load). Optimized MySQL queries, boosting performance & user engagement by 25%.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="Skills" class="my-40 px-4 md:px-12 lg:px-16 text-white">
+    <h1 class="text-center text-3xl bold mb-12">My Skills</h1>
+    <div class="flex flex-col md:flex-row justify-center items-center md:items-stretch gap-10">
+      <div class="w-full md:w-1/2 flex justify-center">
+        <div class="w-full max-w-md">
+          <h2 class="text-xl font-semibold underline text-center mb-6">Technical Skills</h2>
+          
+          <div>
+            <i class="fa-brands fa-html5 text-orange-500 text-lg"></i>
+            <div class="text-sm">HTML</div>
+            <div class="flex items-center gap-2">
+              <meter value="95" min="0" max="100" class="w-full max-w-xs h-3 rounded-full bg-gray-200"></meter>
+              <span>95%</span>
+            </div>
+          </div>
+
+          <div>
+            <i class="fa-brands fa-css3-alt text-blue-500 text-lg"></i>
+            <div class="text-sm">CSS</div>
+            <div class="flex items-center gap-2">
+              <meter value="95" min="0" max="100" class="w-full max-w-xs h-3 rounded-full bg-gray-200"></meter>
+              <span>95%</span>
+            </div>
+          </div>
+
+          <div>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Tailwind_CSS_Logo.svg"
+                alt="Tailwind CSS"
+                class="w-5 h-5 inline-block" />
+            <div class="text-sm">Tailwindcss</div>
+            <div class="flex items-center gap-2">
+              <meter value="95" min="0" max="100" class="w-full max-w-xs h-3 rounded-full bg-gray-200"></meter>
+              <span>95%</span>
+            </div>
+          </div>
+
+          <div>
+            <i class="fa-brands fa-js text-yellow-400 text-lg"></i>
+            <div class="text-sm">Javascript</div>
+            <div class="flex items-center gap-2">
+              <meter value="70" min="0" max="100" class="w-full max-w-xs h-3 rounded-full bg-gray-200"></meter>
+              <span>70%</span>
+            </div>
+          </div>
+
+          <div>
+            <i class="fa-brands fa-react text-cyan-300 text-lg"></i>
+            <div class="text-sm">React.js</div>
+            <div class="flex items-center gap-2">
+              <meter value="70" min="0" max="100" class="w-full max-w-xs h-3 rounded-full bg-gray-200"></meter>
+              <span>70%</span>
+            </div>
+          </div>
+
+          <div>
+            <i class="fa-brands fa-java text-blue-700 text-lg"></i>
+            <div class="text-sm">Java</div>
+            <div class="flex items-center gap-2">
+              <meter value="80" min="0" max="100" class="w-full max-w-xs h-3 rounded-full bg-gray-200"></meter>
+              <span>80%</span>
+            </div>
+          </div>
+
+          <div>
+            <i class="fa-solid fa-database text-cyan-600 text-lg"></i>
+            <div class="text-sm">MySQL</div>
+            <div class="flex items-center gap-2">
+              <meter value="85" min="0" max="100" class="w-full max-w-xs h-3 rounded-full bg-gray-200"></meter>
+              <span>85%</span>
+            </div>
+          </div>
+
+          <div>
+            <i class="fa-brands fa-github text-white text-lg"></i>
+            <div class="text-sm">Github</div>
+            <div class="flex items-center gap-2">
+              <meter value="80" min="0" max="100" class="w-full max-w-xs h-3 rounded-full bg-gray-200"></meter>
+              <span>80%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="w-full md:w-1/2 flex flex-col items-center">
+        <h2 class="text-xl font-semibold underline text-center mb-6">Professional Skills</h2>
+        <div class="flex items-center justify-center min-h-[500px]">
+          <div class="grid grid-cols-2 gap-8">
+            <div class="flex flex-col items-center gap-3">
+              <svg viewBox="0 0 36 36" class="w-24 h-24">
+                <circle class="text-gray-800" stroke-width="3" stroke="currentColor" fill="none" cx="18" cy="18" r="15.9155"/>
+                <circle class="text-sky-500" stroke-width="3" stroke-dasharray="70, 100" stroke-linecap="round" stroke="currentColor" fill="none" cx="18" cy="18" r="15.9155"/>
+                <text x="18" y="21" fill="white" font-size="7" text-anchor="middle" alignment-baseline="middle" font-weight="bold">70%</text>
+              </svg>
+              <p>Creativity</p>
+            </div>
+
+            <div class="flex flex-col items-center gap-3">
+              <svg viewBox="0 0 36 36" class="w-24 h-24">
+                <circle class="text-gray-800" stroke-width="3" stroke="currentColor" fill="none" cx="18" cy="18" r="15.9155"/>
+                <circle class="text-sky-500" stroke-width="3" stroke-dasharray="80, 100" stroke-linecap="round" stroke="currentColor" fill="none" cx="18" cy="18" r="15.9155"/>
+                <text x="18" y="21" fill="white" font-size="7" text-anchor="middle" alignment-baseline="middle" font-weight="bold">80%</text>
+              </svg>
+              <p>Communication</p>
+            </div>
+
+            <div class="flex flex-col items-center gap-3">
+              <svg viewBox="0 0 36 36" class="w-24 h-24">
+                <circle class="text-gray-800" stroke-width="3" stroke="currentColor" fill="none" cx="18" cy="18" r="15.9155"/>
+                <circle class="text-sky-500" stroke-width="3" stroke-dasharray="85, 100" stroke-linecap="round" stroke="currentColor" fill="none" cx="18" cy="18" r="15.9155"/>
+                <text x="18" y="21" fill="white" font-size="7" text-anchor="middle" alignment-baseline="middle" font-weight="bold">85%</text>
+              </svg>
+              <p>Teamwork</p>
+            </div>
+
+            <div class="flex flex-col items-center gap-3">
+              <svg viewBox="0 0 36 36" class="w-24 h-24">
+                <circle class="text-gray-800" stroke-width="3" stroke="currentColor" fill="none" cx="18" cy="18" r="15.9155"/>
+                <circle class="text-sky-500" stroke-width="3" stroke-dasharray="90, 100" stroke-linecap="round" stroke="currentColor" fill="none" cx="18" cy="18" r="15.9155"/>
+                <text x="18" y="21" fill="white" font-size="7" text-anchor="middle" alignment-baseline="middle" font-weight="bold">90%</text>
+              </svg>
+              <p>Problem Solving</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECT -->
+  <section id="Project" class="my-40 px-6">
+    <h1 class="text-center text-3xl font-bold mb-20">Projects</h1>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-2 justify-items-center">
+      <div class="relative group">
+        <img src="/images/img-1.jpg" class="w-full h-62 object-cover"/>
+        <div class="absolute inset-0 bg-[#22d3ee]/50 opacity-0 group-hover:opacity-100 transition p-4 text-black">
+          <h2 class="text-center font-bold">Project 1</h2>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+      </div>
+      <div class="relative group">
+        <img src="/images/img-1.jpg" class="w-full h-62 object-cover"/>
+        <div class="absolute inset-0 bg-[#22d3ee]/50 opacity-0 group-hover:opacity-100 transition p-4 text-black">
+          <h2 class="text-center font-bold">Project 2</h2>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+      </div>
+      <div class="relative group">
+        <img src="/images/img-1.jpg" class="w-full h-62 object-cover"/>
+        <div class="absolute inset-0 bg-[#22d3ee]/50 opacity-0 group-hover:opacity-100 transition p-4 text-black">
+          <h2 class="text-center font-bold">Project 3</h2>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="Contact" class="my-20 px-6 md:px-20 flex flex-col md:flex-row gap-16 justify-between"> 
+    <div class="md:w-1/2">
+      <h1 class="text-3xl font-bold mb-2">Contact Me</h1>
+      <h4 class="text-xl mb-4">Let's work together</h4>
+      <p class="mb-4">Reach out to me via email or phone. I'm open to collaboration and freelance opportunities.</p>
+      <p class="mb-2"><i class="fa-solid fa-envelope text-blue-600"></i> binthia.work@gmail.com</p>
+      <p><i class="fa-solid fa-phone-volume text-green-600"></i> +91 1234567890</p>
+      <div class="mt-4 flex gap-4">
+        <a href="https://github.com/Binthia"><i class="fa-brands fa-github text-2xl"></i></a>
+        <a href="https://www.linkedin.com/in/binthia-v-h/"><i class="fa-brands fa-linkedin text-2xl"></i></a>
+      </div>
+    </div>
+
+    <div class="md:w-1/2 w-full">
+      <input type="text" placeholder="Your Name" class="w-full p-3 rounded text-black mb-4"/>
+      <input type="email" placeholder="Your Email" class="w-full p-3 rounded text-black mb-4"/>
+      <input type="text" placeholder="Subject" class="w-full p-3 rounded text-black mb-4"/>
+      <textarea placeholder="Message" class="w-full p-3 rounded text-black h-32 mb-4"></textarea>
+      <button class="bg-[#06b6d4] text-black px-6 py-2 rounded-full hover:shadow-[0_0_10px_#22d3ee]">Submit</button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#050918] text-center py-4 text-sm text-white">
+    &copy; 2025 Binthia V H. All rights reserved.
+  </footer>
+
+  <script src="/script.js"></script>
+</body>
+</html>
